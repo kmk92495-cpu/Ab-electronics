@@ -1,0 +1,29 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #102a43;
+}
+
+h1 {
+  font-size: 28px;
+}
+
+h3 {
+  color: #243b53;
+}
+
+button {
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  body {
+    font-size: 14px;
+  }
+}
